@@ -1,0 +1,5 @@
+Write Shell Script to generate prime numbers.
+Implement the SJF (Preemptive) CPU scheduling algorithms by defining the process structure
+Simulation of ls and rm commands using system calls
+Write a program to generate and print Prime numbers between a given range(between M & N) with the following requirements - M& N should be passed as command line arguments - Error checking should be done to verify the required number of arguments at the command line - Parent program should create a child and distribute the task of generating Prime numbers to its child. - The code for generating Prime numbers should reside in different program. - Child should write the generated Prime numbers to a shared memory. - Parent process has to print by retrieving the Prime numbers from the shared memory
+
